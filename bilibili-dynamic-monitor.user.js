@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         B站UP主动态监控
-// @namespace    https://github.com/bilibili-dynamic-monitor
+// @namespace    https://github.com/xicheng48/bilibili-dynamic-monitor
 // @version      2.3.0
 // @description  监控指定UP主的B站动态，新动态按通知队列冷却提醒，支持测试按钮，历史时间按北京时间显示
-// @author       XiCheng+GPT
+// @author       XiCheng148
 // @match        https://space.bilibili.com/*/dynamic
 // @grant        GM_notification
 // @grant        GM_setValue
